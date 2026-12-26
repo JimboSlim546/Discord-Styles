@@ -4,26 +4,26 @@
 }
 
 @container style(--style: HoL) {
-  .scroller__36d07 {
+  .scroller_8AE1Qq {
 
     /* Hide avatar and timestamp */
-    .avatar_c19a55,
-    .timestamp_c19a55 {
+    .avatar_2i8Bfm,
+    .timestamp_2i8Bfm {
       display: none;
     }
 
     /* Font */
-    .header_c19a55,
-    .contents_c19a55>.messageContent_c19a55,
-    .content__122e4>.messageContent_c19a55,
-    .embedFull__623de {
+    .header_2i8Bfm,
+    .contents_2i8Bfm>.messageContent_2i8Bfm,
+    .content_4dy_KE>.messageContent_2i8Bfm,
+    .embedFull_XyW1ZT {
       font-family: 'RocknRoll One';
       font-size-adjust: 0.5;
       text-shadow: 0px 2px #000;
     }
 
     /* Header box */
-    .header_c19a55 {
+    .header_2i8Bfm {
       display: inline-block;
 
       padding: 0 10px 1px 13px;
@@ -35,13 +35,13 @@
     }
 
     /* Remove role color */
-    .headerText_c19a55>.username_c19a55 {
+    .headerText_2i8Bfm>.username_2i8Bfm {
       color: #fff !important;
     }
 
     /* Message text container */
-    .contents_c19a55>.messageContent_c19a55,
-    .message__5126c>.container_b7e1cb {
+    .contents_2i8Bfm>.messageContent_2i8Bfm,
+    .message_SY_P2T>.container_YUQhib {
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -61,7 +61,7 @@
     }
 
     /* Restore replies */
-    .repliedMessage_c19a55 {
+    .repliedMessage_2i8Bfm {
       font-family: var(--font-primary);
       font-size-adjust: none;
       text-shadow: none;
@@ -77,11 +77,11 @@
     }
 
     /* Spacing adjustments */
-    .contents_c19a55 {
+    .contents_2i8Bfm {
       margin-left: -45px;
     }
 
-    .message__5126c>.container_b7e1cb {
+    .message_SY_P2T>.container_YUQhib {
       justify-content: center;
       left: -56px;
 
@@ -90,16 +90,16 @@
       padding: 10px 44px;
     }
 
-    .markup__75297 .inline {
+    .markup_ku1OHH .inline {
       margin: 5px 0;
     }
 
-    .nonVisualMediaItemContainer_f4758a {
+    .nonVisualMediaItemContainer_idVBIj {
       margin-top: 0;
     }
 
     /* Remove box if it only contains reactions */
-    .message__5126c:has(.container_b7e1cb>.reactions__23977:only-child) .container_b7e1cb {
+    .message_SY_P2T:has(.container_YUQhib>.reactions_MmKct8:only-child) .container_YUQhib {
       min-height: revert;
       margin: revert;
       padding: revert;
@@ -108,11 +108,11 @@
     }
 
     /* Hide the boxes if they're empty */
-    .message__5126c:has(.container_b7e1cb):has(.messageContent_c19a55:empty) .contents_c19a55>.messageContent_c19a55 {
+    .message_SY_P2T:has(.container_YUQhib):has(.messageContent_2i8Bfm:empty) .contents_2i8Bfm>.messageContent_2i8Bfm {
       display: none;
     }
 
-    .message__5126c:has(.container_b7e1cb):has(.container_b7e1cb:empty) .container_b7e1cb {
+    .message_SY_P2T:has(.container_YUQhib):has(.container_YUQhib:empty) .container_YUQhib {
       display: none;
     }
   }

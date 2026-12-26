@@ -15,10 +15,10 @@
 }
 
 @container style(--style: mindspike) {
-  .scroller__36d07 {
+  .scroller_8AE1Qq {
     
     /* Avatar */
-    .avatar_c19a55 {
+    .avatar_2i8Bfm {
       left: -56px;
 
       width: 56px;
@@ -30,16 +30,16 @@
       border-radius: 0;
     }
 
-    .avatar_c19a55:hover {
+    .avatar_2i8Bfm:hover {
       border-color: yellow;
     }
 
-    .mentioned__5126c .avatar_c19a55 {
+    .mentioned_SY_P2T .avatar_2i8Bfm {
       border: 1px dashed yellow;
     }
 
     /* Header */
-    .header_c19a55 {
+    .header_2i8Bfm {
       margin-bottom: 4px;
       padding: 0 0 0.3rem 8px;
 
@@ -48,11 +48,11 @@
       overflow: visible !important;
     }
 
-    .mentioned__5126c .header_c19a55 {
+    .mentioned_SY_P2T .header_2i8Bfm {
       border: 1px dashed yellow;
     }
 
-    .headerText_c19a55>.username_c19a55 {
+    .headerText_2i8Bfm>.username_2i8Bfm {
       vertical-align: top;
 
       font-family: 'Libre Barcode 128' !important;
@@ -62,19 +62,19 @@
       overflow: visible !important;
     }
 
-    .username_c19a55:hover {
+    .username_2i8Bfm:hover {
       color: white !important;
       text-decoration: none !important;
     }
 
-    .timestamp_c19a55 {
+    .timestamp_2i8Bfm {
       left: -56px !important;
 
       font-size-adjust: 0.55;
     }
 
     /* Message Box */
-    .message__5126c {
+    .message_SY_P2T {
       margin: 0 1% 0 1.2%;
       padding-right: 0 !important;
 
@@ -90,7 +90,7 @@
       opacity: 1 !important;
     }
 
-    .mentioned__5126c {
+    .mentioned_SY_P2T {
       border-style: dashed;
       border-color: yellow;
 
@@ -105,12 +105,12 @@
       }
     }
 
-    .contents_c19a55 {
+    .contents_2i8Bfm {
       position: relative !important;
     }
 
     /* Message Text */
-    .messageContent_c19a55 {
+    .messageContent_2i8Bfm {
       margin: 0 !important;
       padding: 0 8px !important;
 
@@ -121,12 +121,12 @@
       overflow: visible !important;
     }
 
-    .markup__75297 {
+    .markup_ku1OHH {
       line-height: 1.25em;
     }
 
     /* Spoilers */
-    .spoilerMarkdownContent__299eb {
+    .spoilerMarkdownContent_0_7_Rr {
       padding: 0 2px;
 
       border: 1px solid aqua;
@@ -134,7 +134,7 @@
     }
 
     /* Code Blocks */
-    .codeContainer__75297 code {
+    .codeContainer_ku1OHH code {
       border: 1px solid magenta;
       border-radius: 0;
 
@@ -144,7 +144,7 @@
       font-size-adjust: 0.55;
     }
 
-    .markup__75297 .inline {
+    .markup_ku1OHH .inline {
       margin: 2px 2px;
       padding: 0 2px;
 
@@ -156,17 +156,17 @@
       font-size-adjust: 0.55;
     }
 
-    .spoilerMarkdownContent__299eb.hidden__299eb {
+    .spoilerMarkdownContent_0_7_Rr.hidden_0_7_Rr {
       background: aqua;
     }
 
-    .embedFull__623de,
-    .visualMediaItemContainer_f4758a {
+    .embedFull_XyW1ZT,
+    .visualMediaItemContainer_idVBIj {
       margin-left: 0.7%;
     }
 
     /* Embeds */
-    .embedTitle__623de {
+    .embedTitle_XyW1ZT {
       font-family: 'Libre Barcode 128' !important;
       font-size: 2.2rem;
       font-weight: normal;
@@ -175,7 +175,7 @@
       overflow: visible;
     }
 
-    .embedFull__623de {
+    .embedFull_XyW1ZT {
       border: 1px dashed;
       border-left: 4px solid;
       border-left-color: none;
@@ -186,21 +186,21 @@
       border-color: yellow !important;
     }
 
-    .nonVisualMediaItem_f4758a {
+    .nonVisualMediaItem_idVBIj {
       border: 1px dashed;
       border-color: yellow;
     }
 
     /* Spacing adjustments */
-    .groupStart__5126c {
+    .groupStart_SY_P2T {
       margin-top: 8px !important;
       padding-top: 12px !important;
 
       border-top-width: 1px;
     }
 
-    li:has(+ * .groupStart__5126c,
-      + :not(li, .isUnread__908e2:not(.beforeGroup__5126c), .backgroundFlash__5126c)) .message__5126c {
+    li:has(+ * .groupStart_SY_P2T,
+      + :not(li, .isUnread_4TfzT5:not(.beforeGroup_SY_P2T), .backgroundFlash_SY_P2T)) .message_SY_P2T {
       margin-bottom: 8px !important;
       padding-bottom: 8px !important;
 
@@ -208,7 +208,7 @@
     }
 
     /* Removes all rounding */
-    .container_b7e1cb * {
+    .container_YUQhib * {
       border-radius: 0 !important;
     }
   }

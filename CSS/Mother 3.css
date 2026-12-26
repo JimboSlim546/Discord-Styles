@@ -4,23 +4,23 @@
 }
 
 @container style(--style: M3) {
-  .scroller__36d07 {
+  .scroller_8AE1Qq {
 
     /* Hides avatar and timestamp */
-    .avatar_c19a55,
-    .timestamp_c19a55 {
+    .avatar_2i8Bfm,
+    .timestamp_2i8Bfm {
       display: none;
     }
 
     /* Font */
-    .header_c19a55,
-    .contents_c19a55 {
+    .header_2i8Bfm,
+    .contents_2i8Bfm {
       font-family: 'Orange Kid';
       font-size-adjust: 0.7;
     }
 
     /* Header box */
-    .header_c19a55 {
+    .header_2i8Bfm {
       position: absolute;
       top: -24px;
       left: 16px;
@@ -47,12 +47,12 @@
     }
 
     /* Prepend a bullet point to the message */
-    .contents_c19a55>.messageContent_c19a55::before {
+    .contents_2i8Bfm>.messageContent_2i8Bfm::before {
       content: "• ";
     }
 
     /* Message text container */
-    .contents_c19a55>.messageContent_c19a55 {
+    .contents_2i8Bfm>.messageContent_2i8Bfm {
       min-height: 56px;
       left: 16px;
 
@@ -64,7 +64,7 @@
       line-height: 32px;
     }
 
-    .message__5126c>.container_b7e1cb {
+    .message_SY_P2T>.container_YUQhib {
       left: -56px;
       
       margin-right: -66px;
@@ -77,62 +77,62 @@
 
 
     /* Remove bullet point */
-    .message__5126c:has(.blockquoteContainer__75297, .codeContainer__75297) .messageContent_c19a55::before {
+    .message_SY_P2T:has(.blockquoteContainer_ku1OHH, .codeContainer_ku1OHH) .messageContent_2i8Bfm::before {
       content: none;
     }
 
     /* Restore replies */
-    .repliedMessage_c19a55,
-    .reactions__23977 {
+    .repliedMessage_2i8Bfm,
+    .reactions_MmKct8 {
       font-family: var(--font-primary);
       font-size-adjust: none;
     }
 
     /* Restore code blocks */
-    .codeContainer__75297 {
+    .codeContainer_ku1OHH {
       font-size-adjust: none;
       padding-bottom: 5px;
     }
 
-    .markup__75297 .inline {
+    .markup_ku1OHH .inline {
       font-size-adjust: none;
     }
 
     /* Spacing adjustments */
-    .groupStart__5126c {
+    .groupStart_SY_P2T {
       margin-top: 34px !important;
     }
 
-    .message__5126c:has(.headerText_c19a55):has(.repliedMessage_c19a55) {
-      .header_c19a55 {
+    .message_SY_P2T:has(.headerText_2i8Bfm):has(.repliedMessage_2i8Bfm) {
+      .header_2i8Bfm {
         top: -2px;
       }
 
-      .repliedMessage_c19a55 {
+      .repliedMessage_2i8Bfm {
         top: -25px;
       }
     }
 
-    .message__5126c:has(.visualMediaItemContainer_f4758a):has(.messageContent_c19a55:not(:empty)) .contents_c19a55>.messageContent_c19a55 {
+    .message_SY_P2T:has(.visualMediaItemContainer_idVBIj):has(.messageContent_2i8Bfm:not(:empty)) .contents_2i8Bfm>.messageContent_2i8Bfm {
       min-height: 25px;
     }
 
     /* Hide the boxes if they're empty */
-    .message__5126c:has(.container_b7e1cb):not(:has(.messageContent_c19a55:not(:empty))) .messageContent_c19a55 {
+    .message_SY_P2T:has(.container_YUQhib):not(:has(.messageContent_2i8Bfm:not(:empty))) .messageContent_2i8Bfm {
       display: none !important;
     }
 
-    .message__5126c:has(.container_b7e1cb):not(:has(.container_b7e1cb:not(:empty))) .container_b7e1cb {
+    .message_SY_P2T:has(.container_YUQhib):not(:has(.container_YUQhib:not(:empty))) .container_YUQhib {
       display: none !important;
     }
   }
 }
 
 @container style(--style: M3) and style(--avatar: true) {
-  .scroller__36d07 {
+  .scroller_8AE1Qq {
 
     /* Enlarges avatar and adjusts spacing accordingly */
-    .avatar_c19a55 {
+    .avatar_2i8Bfm {
       display: block;
       width: auto;
       height: 83px;
@@ -140,16 +140,16 @@
       border-radius: 0;
     }
 
-    .message__5126c:has(.avatar_c19a55) {
+    .message_SY_P2T:has(.avatar_2i8Bfm) {
 
-      .header_c19a55,
-      .contents_c19a55>.messageContent_c19a55,
-      .container_b7e1cb {
+      .header_2i8Bfm,
+      .contents_2i8Bfm>.messageContent_2i8Bfm,
+      .container_YUQhib {
         padding-left: 90px;
       }
     }
 
-    .message__5126c:has(.avatar_c19a55):has(.repliedMessage_c19a55) .avatar_c19a55 {
+    .message_SY_P2T:has(.avatar_2i8Bfm):has(.repliedMessage_2i8Bfm) .avatar_2i8Bfm {
       top: 0px;
     }
   }
@@ -158,7 +158,7 @@
 @container style(--style: M3) and style(--color) {
 
   /* Username color override */
-  .headerText_c19a55>.username_c19a55 {
+  .headerText_2i8Bfm>.username_2i8Bfm {
     color: var(--color) !important;
   }
 }

@@ -4,18 +4,18 @@
 }
 
 @container style(--style: Skawo) {
-  .scroller__36d07 {
+  .scroller_8AE1Qq {
 
     /* Hide avatar, username and timestamp */
-    .avatar_c19a55,
-    .header_c19a55,
-    .timestamp_c19a55 {
+    .avatar_2i8Bfm,
+    .header_2i8Bfm,
+    .timestamp_2i8Bfm {
       display: none;
     }
 
     /* Message box */
-    .contents_c19a55,
-    .container_b7e1cb {
+    .contents_2i8Bfm,
+    .container_YUQhib {
       margin-left: -56px;
       margin-right: -10px;
 
@@ -24,7 +24,7 @@
       font-family: 'Delfino';
     }
 
-    .contents_c19a55>.messageContent_c19a55 {
+    .contents_2i8Bfm>.messageContent_2i8Bfm {
       align-content: center;
 
       min-height: 50px;
@@ -32,7 +32,7 @@
       text-align: center;
     }
 
-    .container_b7e1cb {
+    .container_YUQhib {
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -40,13 +40,13 @@
     }
 
     /* Quotes */
-    .blockquoteContainer__75297,
-    .reactions__23977 {
+    .blockquoteContainer_ku1OHH,
+    .reactions_MmKct8 {
       justify-content: center;
     }
 
     /* Code blocks */
-    .codeContainer__75297 {
+    .codeContainer_ku1OHH {
       left: 13.3%;
 
       margin-top: -0.4%;
@@ -55,8 +55,8 @@
     }
 
     /* Embeds and images */
-    .embedFull__623de,
-    .visualMediaItemContainer_f4758a {
+    .embedFull_XyW1ZT,
+    .visualMediaItemContainer_idVBIj {
       display: flex;
       justify-content: center;
 
@@ -64,21 +64,21 @@
     }
 
     /* Hide the boxes if they're empty */
-    .message__5126c:has(.container_b7e1cb):not(:has(.messageContent_c19a55:not(:empty))) .messageContent_c19a55 {
+    .message_SY_P2T:has(.container_YUQhib):not(:has(.messageContent_2i8Bfm:not(:empty))) .messageContent_2i8Bfm {
       display: none !important;
     }
 
-    .message__5126c:has(.container_b7e1cb):not(:has(.container_b7e1cb:not(:empty))) .container_b7e1cb {
+    .message_SY_P2T:has(.container_YUQhib):not(:has(.container_YUQhib:not(:empty))) .container_YUQhib {
       display: none !important;
     }
   }
 }
 
 @container style(--style: Skawo) and style(--avatar: true) {
-  .scroller__36d07 {
+  .scroller_8AE1Qq {
 
     /* Moves avatar into message box */
-    .avatar_c19a55 {
+    .avatar_2i8Bfm {
       display: block;
 
       margin: 5px;
@@ -89,7 +89,7 @@
     }
 
     /* Spacing adjustments */
-    .message__5126c:has(.avatar_c19a55) .contents_c19a55>.messageContent_c19a55 {
+    .message_SY_P2T:has(.avatar_2i8Bfm) .contents_2i8Bfm>.messageContent_2i8Bfm {
       margin-left: -15px;
       margin-right: 57px;
     }

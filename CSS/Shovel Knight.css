@@ -6,24 +6,24 @@
 }
 
 @container style(--style: SK) {
-  .scroller__36d07 {
+  .scroller_8AE1Qq {
 
     /* Hide username and timestamp */
-    .header_c19a55,
-    .timestamp_c19a55 {
+    .header_2i8Bfm,
+    .timestamp_2i8Bfm {
       display: none;
     }
 
     /* Font */
-    .contents_c19a55>.messageContent_c19a55,
-    .embedFull__623de {
+    .contents_2i8Bfm>.messageContent_2i8Bfm,
+    .embedFull_XyW1ZT {
       font-family: 'SK';
       font-size-adjust: 0.4375;
       line-height: 12px;
     }
 
     /* Portrait */
-    .avatar_c19a55 {
+    .avatar_2i8Bfm {
       position: absolute;
       top: -2px;
       left: -48px;
@@ -36,14 +36,14 @@
     }
 
     /* Prepend a name to the message */
-    .contents_c19a55>.messageContent_c19a55::before {
+    .contents_2i8Bfm>.messageContent_2i8Bfm::before {
       content: var(--username, var(--name)) ": ";
       color: var(--color);
     }
 
     /* Message text container */
-    .contents_c19a55,
-    .message__5126c>.container_b7e1cb {
+    .contents_2i8Bfm,
+    .message_SY_P2T>.container_YUQhib {
       position: relative;
       left: -8px;
 
@@ -68,21 +68,21 @@
     }
 
     /* Spacing adjustments */
-    .message__5126c>.container_b7e1cb {
+    .message_SY_P2T>.container_YUQhib {
       padding: 8px 7px 4px 7px;
     }
 
-    .embedFull__623de {
+    .embedFull_XyW1ZT {
       margin-bottom: 5px;
     }
 
     /* Restore replies */
-    .repliedMessage_c19a55 {
+    .repliedMessage_2i8Bfm {
       font-family: var(--font-primary);
     }
 
     /* Remove box if it only contains reactions */
-    .message__5126c:has(.container_b7e1cb>.reactions__23977:only-child) .container_b7e1cb {
+    .message_SY_P2T:has(.container_YUQhib>.reactions_MmKct8:only-child) .container_YUQhib {
       min-height: revert;
       margin: revert;
       padding: revert;
@@ -91,7 +91,7 @@
     }
 
     /* Hide the boxes if they're empty */
-    .message__5126c:has(.container_b7e1cb):has(.messageContent_c19a55:empty) .contents_c19a55>.messageContent_c19a55 {
+    .message_SY_P2T:has(.container_YUQhib):has(.messageContent_2i8Bfm:empty) .contents_2i8Bfm {
       min-height: 0;
       padding: 0;
     }

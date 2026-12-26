@@ -4,17 +4,17 @@
 }
 
 @container style(--style: SMW) {
-  .scroller__36d07 {
+  .scroller_8AE1Qq {
 
     /* Hide avatar, role icon, and timestamp */
-    .avatar_c19a55,
-    .roleIcon_c19a55,
-    .timestamp_c19a55,
-    .isUnread__908e2 {
+    .avatar_2i8Bfm,
+    .roleIcon_2i8Bfm,
+    .timestamp_2i8Bfm,
+    .isUnread_4TfzT5 {
       display: none;
     }
 
-    .header_c19a55 {
+    .header_2i8Bfm {
       display: flex;
       align-items: flex-end;
 
@@ -30,7 +30,7 @@
     }
 
     /* Workaround from not being able to replace the avatar */
-    .headerText_c19a55 {
+    .headerText_2i8Bfm {
       height: 31px;
       margin-top: 7px;
       margin-left: 30px;
@@ -41,7 +41,7 @@
       background-position: left;
     }
 
-    .headerText_c19a55>.username_c19a55 {
+    .headerText_2i8Bfm>.username_2i8Bfm {
       top: 17px;
       margin-left: 58px;
 
@@ -50,8 +50,8 @@
     }
 
     /* Message text container */
-    .contents_c19a55,
-    .message__5126c>.container_b7e1cb {
+    .contents_2i8Bfm,
+    .message_SY_P2T>.container_YUQhib {
       border-style: solid;
       border-width: 0px 17px 0px 17px;
 
@@ -62,44 +62,44 @@
     }
 
     /* Spacing adjustments */
-    .groupStart__5126c {
+    .groupStart_SY_P2T {
       margin-top: 8px !important;
     }
 
-    .message__5126c {
+    .message_SY_P2T {
       margin-top: -4px;
       margin-bottom: 0px;
     }
 
-    .contents_c19a55,
-    .message__5126c>.container_b7e1cb {
+    .contents_2i8Bfm,
+    .message_SY_P2T>.container_YUQhib {
       margin-left: -56px;
       margin-right: -10px;
     }
 
-    .contents_c19a55>.messageContent_c19a55 {
+    .contents_2i8Bfm>.messageContent_2i8Bfm {
       margin-left: 0px;
     }
 
-    .contents_c19a55>.messageContent_c19a55,
-    .message__5126c>.container_b7e1cb {
+    .contents_2i8Bfm>.messageContent_2i8Bfm,
+    .message_SY_P2T>.container_YUQhib {
       padding: 5px 10px;
     }
 
     /* Add bottom border to the last message */
-    li:has(+ * .groupStart__5126c, + :not(li, .isUnread__908e2:not(.beforeGroup__5126c), .backgroundFlash__5126c)) {
+    li:has(+ * .groupStart_SY_P2T, + :not(li, .isUnread_4TfzT5:not(.beforeGroup_SY_P2T), .backgroundFlash_SY_P2T)) {
 
-      .message__5126c:has(.container_b7e1cb:empty) .contents_c19a55 {
+      .message_SY_P2T:has(.container_YUQhib:empty) .contents_2i8Bfm {
         border-bottom-width: 18px;
         border-image-width: 0px 17px 18px 17px;
       }
 
-      .message__5126c:has(.container_b7e1cb:not(:empty)) .message__5126c>.container_b7e1cb {
+      .message_SY_P2T:has(.container_YUQhib:not(:empty)) .message_SY_P2T>.container_YUQhib {
         border-bottom-width: 18px;
         border-image-width: 0px 17px 18px 17px;
       }
 
-      .message__5126c:has(.container_b7e1cb):has(.messageContent_c19a55:empty) .message__5126c>.container_b7e1cb {
+      .message_SY_P2T:has(.container_YUQhib):has(.messageContent_2i8Bfm:empty) .message_SY_P2T>.container_YUQhib {
         border-bottom-width: 18px;
         border-image-width: 0px 17px 18px 17px;
       }
